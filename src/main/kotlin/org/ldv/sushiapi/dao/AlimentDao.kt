@@ -1,4 +1,7 @@
 package org.ldv.sushiapi.dao
 
-class AlimentDAO {
+import org.ldv.sushi_api.model.entity.Aliment
+import org.springframework.data.jpa.repository.JpaRepository
+
+interface AlimentDao : JpaRepository<Aliment, Long> {
 }
